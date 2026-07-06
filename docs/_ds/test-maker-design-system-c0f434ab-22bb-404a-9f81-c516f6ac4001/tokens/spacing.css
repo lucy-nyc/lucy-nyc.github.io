@@ -1,0 +1,37 @@
+/* Test Maker — Spacing, radii & shadow tokens
+ * Spacing follows the source's rem rhythm (roughly 0.4 / 0.6 / 1.2 / 1.5 rem).
+ * Radii and shadows are lifted verbatim from the two source files. */
+
+:root {
+  /* --- Spacing --- */
+  --space-1: 0.25rem;
+  --space-2: 0.4rem;
+  --space-3: 0.6rem;
+  --space-4: 0.9rem;
+  --space-5: 1.2rem;
+  --space-6: 1.5rem;
+  --space-7: 2.2rem;
+  --space-8: 4rem;
+
+  --wrap-max: 860px;        /* app content column */
+  --wrap-max-marketing: 880px;
+
+  /* --- Radii --- */
+  --radius-sm: 4px;         /* answer callout */
+  --radius-md: 8px;         /* inputs, buttons */
+  --radius-btn-marketing: 10px;
+  --radius-lg: 12px;        /* cards */
+  --radius-xl: 16px;        /* marketing video card */
+  --radius-pill: 20px;      /* type pills */
+  --radius-round: 999px;    /* marketing badge */
+
+  /* --- Shadows --- */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.03);          /* app card */
+  --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.06);         /* marketing secondary hover */
+  --shadow-lift: 0 12px 40px rgba(0, 0, 0, 0.06);        /* marketing video card */
+  --shadow-accent: 0 6px 18px rgba(181, 86, 63, 0.28);   /* marketing primary hover glow */
+
+  /* --- Motion --- */
+  --transition-fast: 0.08s ease; /* @kind other */
+  --transition-base: 0.15s ease; /* @kind other */
+}

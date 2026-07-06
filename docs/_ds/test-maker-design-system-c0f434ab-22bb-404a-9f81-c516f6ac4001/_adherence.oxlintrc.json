@@ -1,0 +1,320 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/core/**",
+              "components/feedback/**",
+              "components/forms/**",
+              "ui_kits/app/**",
+              "ui_kits/marketing/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='AnswerCallout'] > JSXAttribute > JSXIdentifier[name!=/^(?:answer|explanation|style|key|ref|className|style|children)$/]",
+        "message": "<AnswerCallout> doesn't accept that prop. Declared props: answer, explanation, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|variant|style|key|ref|className|style|children)$/]",
+        "message": "<Badge> doesn't accept that prop. Declared props: children, variant, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:type|outline)$/]",
+        "message": "<Badge> variant must be one of 'type' | 'outline'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|variant|size|font|disabled|onClick|type|style|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: children, variant, size, font, disabled, onClick, type, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|secondary|ghost)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'secondary' | 'ghost'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg)$/]",
+        "message": "<Button> size must be one of 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='font'] > Literal[value!=/^(?:serif|sans)$/]",
+        "message": "<Button> font must be one of 'serif' | 'sans'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='type'] > Literal[value!=/^(?:button|submit|reset)$/]",
+        "message": "<Button> type must be one of 'button' | 'submit' | 'reset'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|variant|style|key|ref|className|style|children)$/]",
+        "message": "<Card> doesn't accept that prop. Declared props: children, variant, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:warm|plain|feature|video)$/]",
+        "message": "<Card> variant must be one of 'warm' | 'plain' | 'feature' | 'video'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Checkbox'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|value|checked|defaultChecked|onChange|style|key|ref|className|style|children)$/]",
+        "message": "<Checkbox> doesn't accept that prop. Declared props: children, value, checked, defaultChecked, onChange, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FieldLabel'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|htmlFor|style|key|ref|className|style|children)$/]",
+        "message": "<FieldLabel> doesn't accept that prop. Declared props: children, htmlFor, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Input'] > JSXAttribute > JSXIdentifier[name!=/^(?:style|key|ref|className|style|children)$/]",
+        "message": "<Input> doesn't accept that prop. Declared props: style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='QuestionItem'] > JSXAttribute > JSXIdentifier[name!=/^(?:index|type|question|options|answer|explanation|showAnswer|divider|style|key|ref|className|style|children)$/]",
+        "message": "<QuestionItem> doesn't accept that prop. Declared props: index, type, question, options, answer, explanation, showAnswer, divider, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='QuestionItem'] > JSXAttribute[name.name='type'] > Literal[value!=/^(?:multiple_choice|true_false|short_answer)$/]",
+        "message": "<QuestionItem> type must be one of 'multiple_choice' | 'true_false' | 'short_answer'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Select'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|style|key|ref|className|style|children)$/]",
+        "message": "<Select> doesn't accept that prop. Declared props: children, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Spinner'] > JSXAttribute > JSXIdentifier[name!=/^(?:color|size|style|key|ref|className|style|children)$/]",
+        "message": "<Spinner> doesn't accept that prop. Declared props: color, size, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Spinner'] > JSXAttribute[name.name='color'] > Literal[value!=/^(?:light|muted)$/]",
+        "message": "<Spinner> color must be one of 'light' | 'muted'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Textarea'] > JSXAttribute > JSXIdentifier[name!=/^(?:style|key|ref|className|style|children)$/]",
+        "message": "<Textarea> doesn't accept that prop. Declared props: style."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "AnswerCallout": {
+        "replaces": []
+      },
+      "Badge": {
+        "replaces": []
+      },
+      "Button": {
+        "replaces": []
+      },
+      "Card": {
+        "replaces": []
+      },
+      "Checkbox": {
+        "replaces": []
+      },
+      "FieldLabel": {
+        "replaces": []
+      },
+      "Input": {
+        "replaces": []
+      },
+      "QuestionItem": {
+        "replaces": []
+      },
+      "Select": {
+        "replaces": []
+      },
+      "Spinner": {
+        "replaces": []
+      },
+      "Textarea": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--accent",
+      "--accent-marketing",
+      "--accent-soft",
+      "--border-default",
+      "--border-marketing",
+      "--font-app",
+      "--font-marketing",
+      "--font-sans",
+      "--font-serif",
+      "--green-50",
+      "--green-600",
+      "--ink-500",
+      "--ink-900",
+      "--leading-body",
+      "--leading-snug",
+      "--leading-tight",
+      "--line-cool",
+      "--line-warm",
+      "--paper-card",
+      "--paper-cream",
+      "--paper-field",
+      "--paper-warm",
+      "--paper-white",
+      "--radius-btn-marketing",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-pill",
+      "--radius-round",
+      "--radius-sm",
+      "--radius-xl",
+      "--rust-100",
+      "--rust-550",
+      "--rust-600",
+      "--shadow-accent",
+      "--shadow-card",
+      "--shadow-lift",
+      "--shadow-soft",
+      "--space-1",
+      "--space-2",
+      "--space-3",
+      "--space-4",
+      "--space-5",
+      "--space-6",
+      "--space-7",
+      "--space-8",
+      "--success",
+      "--success-soft",
+      "--surface-card",
+      "--surface-card-plain",
+      "--surface-field",
+      "--surface-page",
+      "--surface-page-marketing",
+      "--text-2xs",
+      "--text-accent",
+      "--text-body",
+      "--text-h1",
+      "--text-h1-hero",
+      "--text-h2",
+      "--text-lg",
+      "--text-md",
+      "--text-muted",
+      "--text-on-accent",
+      "--text-sm",
+      "--text-xs",
+      "--tracking-badge",
+      "--tracking-display",
+      "--tracking-hero",
+      "--tracking-label",
+      "--transition-base",
+      "--transition-fast",
+      "--weight-bold",
+      "--weight-normal",
+      "--weight-semibold",
+      "--wrap-max",
+      "--wrap-max-marketing"
+    ],
+    "tokenKinds": {
+      "--paper-cream": "color",
+      "--paper-warm": "color",
+      "--paper-card": "color",
+      "--paper-field": "color",
+      "--paper-white": "color",
+      "--ink-900": "color",
+      "--ink-500": "color",
+      "--line-warm": "color",
+      "--line-cool": "color",
+      "--rust-600": "color",
+      "--rust-550": "color",
+      "--rust-100": "color",
+      "--green-600": "color",
+      "--green-50": "color",
+      "--surface-page": "color",
+      "--surface-page-marketing": "color",
+      "--surface-card": "color",
+      "--surface-card-plain": "color",
+      "--surface-field": "color",
+      "--text-body": "font",
+      "--text-muted": "font",
+      "--text-accent": "font",
+      "--text-on-accent": "font",
+      "--border-default": "color",
+      "--border-marketing": "color",
+      "--accent": "color",
+      "--accent-marketing": "color",
+      "--accent-soft": "color",
+      "--success": "color",
+      "--success-soft": "color",
+      "--font-serif": "font",
+      "--font-sans": "font",
+      "--text-h1": "font",
+      "--text-h1-hero": "font",
+      "--text-h2": "font",
+      "--text-lg": "font",
+      "--text-md": "font",
+      "--text-sm": "font",
+      "--text-xs": "font",
+      "--text-2xs": "font",
+      "--weight-normal": "font",
+      "--weight-semibold": "font",
+      "--weight-bold": "font",
+      "--leading-tight": "font",
+      "--leading-snug": "font",
+      "--leading-body": "font",
+      "--tracking-display": "font",
+      "--tracking-hero": "font",
+      "--tracking-label": "font",
+      "--tracking-badge": "font",
+      "--font-app": "font",
+      "--font-marketing": "font",
+      "--space-1": "spacing",
+      "--space-2": "spacing",
+      "--space-3": "spacing",
+      "--space-4": "spacing",
+      "--space-5": "spacing",
+      "--space-6": "spacing",
+      "--space-7": "spacing",
+      "--space-8": "spacing",
+      "--wrap-max": "spacing",
+      "--wrap-max-marketing": "spacing",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-btn-marketing": "radius",
+      "--radius-lg": "radius",
+      "--radius-xl": "radius",
+      "--radius-pill": "radius",
+      "--radius-round": "radius",
+      "--shadow-card": "shadow",
+      "--shadow-soft": "shadow",
+      "--shadow-lift": "shadow",
+      "--shadow-accent": "shadow",
+      "--transition-fast": "other",
+      "--transition-base": "other"
+    },
+    "fontFamilies": []
+  }
+}

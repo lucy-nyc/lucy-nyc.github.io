@@ -1,143 +1,216 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Lucy Yang — Software Engineer & Web Developer</title>
-    <meta name="description" content="Lucy Yang builds clean, useful web tools end-to-end. Featured project: Test Maker — turn class notes into a grounded practice exam." />
-    <meta property="og:title" content="Lucy Yang — Software Engineer & Web Developer" />
-    <meta property="og:description" content="I build small web tools that do one thing well. See Test Maker, live in production." />
-    <meta property="og:type" content="website" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="site.css" />
-  </head>
-  <body>
-    <!-- NAV -->
-    <nav class="nav">
-      <a class="brand" href="index.html"><span class="brand-mark">L</span><b>Lucy Yang</b></a>
-      <div class="nav-links">
-        <a href="project.html">Work</a>
-        <a href="about.html">About</a>
-        <a class="cta" href="https://test-maker-murex.vercel.app/" target="_blank" rel="noopener">Live demo <span style="font-size:12px">↗</span></a>
-      </div>
-    </nav>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/test-maker-design-system-c0f434ab-22bb-404a-9f81-c516f6ac4001/tokens/colors.css">
+<link rel="stylesheet" href="_ds/test-maker-design-system-c0f434ab-22bb-404a-9f81-c516f6ac4001/tokens/typography.css">
+<link rel="stylesheet" href="_ds/test-maker-design-system-c0f434ab-22bb-404a-9f81-c516f6ac4001/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/test-maker-design-system-c0f434ab-22bb-404a-9f81-c516f6ac4001/styles.css">
+<script src="_ds/test-maker-design-system-c0f434ab-22bb-404a-9f81-c516f6ac4001/_ds_bundle.js"></script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #faf8f4; color: #2c2a26; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .navlink { position: relative; text-decoration: none; color: #6b665c; font-size: 15px; transition: color .15s ease; }
+  .navlink:hover { color: #2c2a26; }
+  .pbtn { display: inline-flex; align-items: center; gap: .4rem; text-decoration: none; font-weight: 600; font-size: 15px; padding: 11px 20px; border-radius: 10px; border: 1px solid #e7e2d8; transition: box-shadow .15s ease, transform .08s ease, background .15s ease; }
+  .pbtn:active { transform: translateY(1px); }
+  .pbtn-primary { background: #b5563f; color: #fff; border-color: #b5563f; }
+  .pbtn-primary:hover { box-shadow: 0 6px 18px rgba(181,86,63,.28); }
+  .pbtn-secondary { background: #fff; color: #2c2a26; }
+  .pbtn-secondary:hover { box-shadow: 0 4px 14px rgba(0,0,0,.06); }
+  .contactrow { text-decoration: none; }
+  .contactrow:hover .cval { color: #b5563f; }
+  html { scroll-padding-top: 84px; }
+</style>
+</helmet>
+
+<div style="min-height:100vh">
+
+  <header style="position:sticky;top:0;z-index:20;background:rgba(250,248,244,.86);backdrop-filter:blur(8px);border-bottom:1px solid #e7e2d8">
+    <div style="max-width:880px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between">
+      <a href="#top" style="text-decoration:none;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:19px;letter-spacing:-.01em;color:#2c2a26">Lucy Yang</a>
+      <nav style="display:flex;align-items:center;gap:26px">
+        <a class="navlink" href="#work">Work</a>
+        <a class="navlink" href="#about">About</a>
+        <a class="navlink" href="#skills">Skills</a>
+        <a class="navlink" href="#contact">Contact</a>
+        <a class="pbtn pbtn-primary" style="padding:8px 16px" href="{{ resumeUrl }}" download>Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" style="max-width:880px;margin:0 auto;padding:0 24px">
 
     <!-- HERO -->
-    <header class="wrap" style="padding-top:64px;padding-bottom:40px">
-      <div class="kicker" style="margin-bottom:26px"><span class="dot"></span> Software engineer · web developer</div>
-      <h1 style="font-size:68px;line-height:1.04;max-width:14ch">I build small web tools that <span class="mark">do one thing</span> well.</h1>
-      <p style="font-size:19px;line-height:1.55;color:var(--muted);max-width:52ch;margin-top:24px">Hi, I'm Lucy. I design and ship clean, useful interfaces end-to-end. Here's a project I built and shipped — turning a pile of class notes into a real practice exam.</p>
-      <div style="display:flex;gap:14px;margin-top:32px;flex-wrap:wrap">
-        <a class="btn btn-primary" href="project.html">View the case study →</a>
-        <a class="btn btn-ghost" href="https://github.com/lucy-nyc/test-maker" target="_blank" rel="noopener">
-          <svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-          View code
+    <section style="padding:88px 0 56px">
+      <x-import component-from-global-scope="TestMakerDesignSystem_c0f434.Badge" variant="outline" hint-size="auto,28px">Software engineer · New grad</x-import>
+      <h1 style="font-family:Georgia,'Times New Roman',serif;font-size:clamp(40px,7vw,60px);line-height:1.05;letter-spacing:-.02em;margin:22px 0 20px;max-width:14ch">Hi, I'm Lucy — I build things end to end.</h1>
+      <p style="font-size:clamp(17px,2.3vw,20px);line-height:1.6;color:#6b665c;margin:0 0 14px;max-width:60ch">A new-grad software engineer building AI-powered software with real guardrails — and someone who's happiest when that work is in service of people. I like ambiguous, fast-changing problems, and I want to put AI to work inside the organizations that need it most.</p>
+      <p style="font-size:15px;color:#6b665c;margin:0 0 30px">New York, NY&nbsp; ·&nbsp; Open to full-time software roles&nbsp; ·&nbsp; Available now</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="pbtn pbtn-primary" href="{{ resumeUrl }}" download>Download résumé →</a>
+        <a class="pbtn pbtn-secondary" href="mailto:lucynyc06@gmail.com">Email me</a>
+        <a class="pbtn pbtn-secondary" href="https://www.linkedin.com/in/lucy-yang-4b7b07329" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT -->
+    <section id="work" style="padding:24px 0 8px">
+      <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:8px">
+        <h2 style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#b5563f;margin:0">Featured project</h2>
+        <span style="font-size:14px;color:#6b665c">01</span>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e7e2d8;border-radius:16px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.06)">
+        <sc-if value="{{ showDemo }}" hint-placeholder-val="{{ true }}">
+          <div style="padding:14px 14px 0">
+            <video controls preload="metadata" playsinline style="width:100%;border-radius:10px;display:block;background:#f4f1ea">
+              <source src="assets/testmaker-demo.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </sc-if>
+        <div style="padding:26px 30px 30px">
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+            <h3 style="font-family:Georgia,'Times New Roman',serif;font-size:28px;letter-spacing:-.01em;margin:0">Test Maker</h3>
+            <span style="font-size:13px;color:#6b665c;border:1px solid #e7e2d8;border-radius:999px;padding:3px 12px">AI study tool</span>
+          </div>
+          <p style="font-size:16px;line-height:1.6;color:#2c2a26;margin:0 0 8px;max-width:64ch">Paste in class material — notes, a chapter, a study guide — and Test Maker writes you a full practice exam grounded strictly in what you gave it. Multiple choice, true/false, and short answer, each question answerable from your own text with no made-up facts.</p>
+          <p style="font-size:15px;line-height:1.6;color:#6b665c;margin:0 0 18px;max-width:64ch">I built it full-stack on Node/Express and Vercel serverless, generating questions through the Google Gemini API. JSON-Schema structured outputs and grounded prompt engineering keep results reliable and directly renderable, with server-side key handling and token/cost guardrails. In-browser PDF import (pdf.js) pulls in your material, and PDF export (jsPDF) gives you a blank test or a full answer key.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px">
+            <x-import component-from-global-scope="TestMakerDesignSystem_c0f434.Badge" variant="type" hint-size="auto,20px">Node / Express</x-import>
+            <x-import component-from-global-scope="TestMakerDesignSystem_c0f434.Badge" variant="type" hint-size="auto,20px">Google Gemini API</x-import>
+            <x-import component-from-global-scope="TestMakerDesignSystem_c0f434.Badge" variant="type" hint-size="auto,20px">Prompt engineering</x-import>
+            <x-import component-from-global-scope="TestMakerDesignSystem_c0f434.Badge" variant="type" hint-size="auto,20px">pdf.js &amp; jsPDF</x-import>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <a class="pbtn pbtn-primary" href="https://test-maker-murex.vercel.app/" target="_blank" rel="noopener">Try it live →</a>
+            <a class="pbtn pbtn-secondary" href="https://lucy-nyc.github.io/" target="_blank" rel="noopener">View the site</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALSO BUILT -->
+    <sc-if value="{{ showAlsoBuilt }}" hint-placeholder-val="{{ true }}">
+    <section style="padding:44px 0 8px">
+      <h2 style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#b5563f;margin:0 0 6px">Beyond Test Maker</h2>
+      <p style="font-size:15px;color:#6b665c;margin:0 0 20px">Other projects and work that shaped how I build.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px">
+        <div style="background:#fff;border:1px solid #e7e2d8;border-radius:12px;padding:22px 24px">
+          <h3 style="font-family:Georgia,serif;font-size:18px;margin:0 0 8px">Gamified task management platform</h3>
+          <p style="font-size:15px;line-height:1.55;color:#6b665c;margin:0">A full-stack productivity app with RPG mechanics — Java (Spring Boot), Vue 3, and JPA. I designed the hero/stats domain model and a live avatar-customization system, and built JWT auth with Spring Security, untangling CORS and integration issues along the way.</p>
+        </div>
+        <div style="background:#fff;border:1px solid #e7e2d8;border-radius:12px;padding:22px 24px">
+          <h3 style="font-family:Georgia,serif;font-size:18px;margin:0 0 8px">ResPawn — 2D chess-themed game</h3>
+          <p style="font-size:15px;line-height:1.55;color:#6b665c;margin:0">A Unity / C# boss-fighter (~14K LOC across 110 scripts) built on an Agile team. I owned combat, boss AI, and progression — an event-driven architecture powering two multi-phase boss fights on a procedural checkerboard arena.</p>
+        </div>
+        <div style="background:#fff;border:1px solid #e7e2d8;border-radius:12px;padding:22px 24px">
+          <h3 style="font-family:Georgia,serif;font-size:18px;margin:0 0 8px">Campaign canvassing</h3>
+          <p style="font-size:15px;line-height:1.55;color:#6b665c;margin:0">Canvassed for a NY assembly-district campaign focused on small businesses, SUNY/CUNY students, and universal healthcare — part of a team effort that reached 25,000+ voters. Mentored new volunteers and learned to read a room fast.</p>
+        </div>
+      </div>
+    </section>
+    </sc-if>
+
+    <!-- ABOUT -->
+    <section id="about" style="padding:56px 0 8px">
+      <h2 style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#b5563f;margin:0 0 18px">About me</h2>
+      <div style="background:#fffdf8;border:1px solid #e3ddd0;border-radius:12px;padding:30px 32px;box-shadow:0 1px 2px rgba(0,0,0,.03)">
+        <p style="font-size:17px;line-height:1.65;color:#2c2a26;margin:0 0 16px;max-width:66ch">I just wrapped up my Computer Science degree at Purdue, and I'm looking for my first full-time engineering role. What I like most is the in-between space where parts of a system meet — I'll happily follow a bug down from a Vue component through a Spring Boot endpoint into a CORS or auth config, and I find that kind of detective work genuinely fun.</p>
+        <p style="font-size:17px;line-height:1.65;color:#2c2a26;margin:0 0 16px;max-width:66ch">I've also got a real pull toward public-interest work. I spent time canvassing for a local campaign — reaching 25,000+ voters as a team, mentoring new volunteers, and getting comfortable with strangers and ambiguity fast. That's the kind of mission I want my engineering to serve: putting AI to work inside the organizations that need it most.</p>
+        <p style="font-size:17px;line-height:1.65;color:#6b665c;margin:0;max-width:66ch">I pick up new codebases quickly, I'm bilingual in English and Mandarin, and I care about building things that are honest and actually useful — the spirit behind Test Maker. If you're hiring, I'd love to talk.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" style="padding:56px 0 8px">
+      <h2 style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#b5563f;margin:0 0 18px">Skills</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px">
+        <div style="background:#fff;border:1px solid #e7e2d8;border-radius:12px;padding:22px 24px">
+          <h3 style="font-family:Georgia,serif;font-size:17px;margin:0 0 12px">Languages &amp; full-stack</h3>
+          <p style="font-size:15px;line-height:1.6;color:#6b665c;margin:0">Python, Java, C, SQL, and JavaScript / Node. Full-stack with Spring Boot, Spring Security, JPA, and Vue 3 — REST API design, validation, and JWT authentication.</p>
+        </div>
+        <div style="background:#fff;border:1px solid #e7e2d8;border-radius:12px;padding:22px 24px">
+          <h3 style="font-family:Georgia,serif;font-size:17px;margin:0 0 12px">AI &amp; testing</h3>
+          <p style="font-size:15px;line-height:1.6;color:#6b665c;margin:0">Hands-on with LLM APIs, prompt engineering, and structured (JSON-Schema) outputs; completed Claude 101 and AI Fluency. Software Testing coursework, and I ramp quickly on unfamiliar codebases.</p>
+        </div>
+        <div style="background:#fff;border:1px solid #e7e2d8;border-radius:12px;padding:22px 24px">
+          <h3 style="font-family:Georgia,serif;font-size:17px;margin:0 0 12px">How I work</h3>
+          <p style="font-size:15px;line-height:1.6;color:#6b665c;margin:0">An effective Agile teammate and leader who explains hard things simply. Bilingual in English and Mandarin, persistent and tactful, and at home in ambiguous, fast-changing work.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section style="padding:56px 0 8px">
+      <h2 style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#b5563f;margin:0 0 18px">Education</h2>
+      <div style="background:#fffdf8;border:1px solid #e3ddd0;border-radius:12px;padding:26px 30px;box-shadow:0 1px 2px rgba(0,0,0,.03);display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px">
+        <div>
+          <h3 style="font-family:Georgia,serif;font-size:20px;margin:0 0 4px">Purdue University</h3>
+          <p style="font-size:16px;color:#2c2a26;margin:0 0 8px">Bachelor of Science in Computer Science</p>
+          <p style="font-size:14px;color:#6b665c;margin:0;max-width:52ch">Coursework: Software Engineering I &amp; II (senior project), Software Testing, Relational Database Systems, Operating Systems, Computer Architecture, Systems Programming, C Programming.</p>
+        </div>
+        <span style="font-size:15px;color:#6b665c;white-space:nowrap;padding-top:4px">July 2023 – May 2026</span>
+      </div>
+      <div style="background:#fffdf8;border:1px solid #e3ddd0;border-radius:12px;padding:22px 30px;box-shadow:0 1px 2px rgba(0,0,0,.03);display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-top:14px">
+        <div>
+          <h3 style="font-family:Georgia,serif;font-size:20px;margin:0 0 4px">Stuyvesant High School</h3>
+          <p style="font-size:14px;color:#6b665c;margin:0">New York, NY</p>
+        </div>
+        <span style="font-size:15px;color:#6b665c;white-space:nowrap;padding-top:4px">Sept 2019 – June 2023</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" style="padding:56px 0 8px">
+      <h2 style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#b5563f;margin:0 0 18px">Get in touch</h2>
+      <div style="background:#fff;border:1px solid #e7e2d8;border-radius:12px;padding:8px 30px">
+        <a class="contactrow" href="mailto:lucynyc06@gmail.com" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #f0ece3">
+          <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#6b665c">Email</span>
+          <span class="cval" style="font-size:16px;color:#2c2a26;transition:color .15s ease">lucynyc06@gmail.com</span>
+        </a>
+        <a class="contactrow" href="tel:+13476843060" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #f0ece3">
+          <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#6b665c">Phone</span>
+          <span class="cval" style="font-size:16px;color:#2c2a26;transition:color .15s ease">347-684-3060</span>
+        </a>
+        <a class="contactrow" href="https://www.linkedin.com/in/lucy-yang-4b7b07329" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #f0ece3">
+          <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#6b665c">LinkedIn</span>
+          <span class="cval" style="font-size:16px;color:#2c2a26;transition:color .15s ease">in/lucy-yang →</span>
+        </a>
+        <a class="contactrow" href="https://lucy-nyc.github.io/" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0">
+          <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#6b665c">Web</span>
+          <span class="cval" style="font-size:16px;color:#2c2a26;transition:color .15s ease">lucy-nyc.github.io →</span>
         </a>
       </div>
-    </header>
-
-    <!-- FEATURED PROJECT MOCKUP -->
-    <section class="wrap" style="padding-top:24px;padding-bottom:20px">
-      <div class="card" style="border-radius:22px;box-shadow:0 24px 60px -30px rgba(27,26,23,0.28);overflow:hidden">
-        <div style="display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid #f0ede4;background:var(--bg)">
-          <span style="width:11px;height:11px;border-radius:50%;background:var(--line)"></span>
-          <span style="width:11px;height:11px;border-radius:50%;background:var(--line)"></span>
-          <span style="width:11px;height:11px;border-radius:50%;background:var(--line)"></span>
-          <span style="margin-left:12px;font-family:var(--f-mono);font-size:12px;color:var(--faint)">test-maker-murex.vercel.app</span>
-        </div>
-        <div style="display:grid;grid-template-columns:0.92fr 1.08fr">
-          <!-- input side -->
-          <div style="padding:34px 32px;border-right:1px solid #f0ede4">
-            <div style="font-family:var(--f-mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-bottom:8px">Test Maker</div>
-            <h3 style="font-size:27px;line-height:1.15;margin-bottom:20px">Paste your class material — get a mock test back.</h3>
-            <div style="font-family:var(--f-mono);font-size:11px;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center">Class material <span style="color:var(--accent);text-transform:none;font-weight:500">+ Import PDF</span></div>
-            <div style="background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13.5px;line-height:1.6;color:var(--muted);height:118px;overflow:hidden">Photosynthesis converts light energy into chemical energy stored in glucose. The light-dependent reactions occur in the thylakoid membrane, producing ATP and NADPH…</div>
-            <div style="margin-top:20px;font-family:var(--f-mono);font-size:11px;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted);margin-bottom:9px">Difficulty</div>
-            <div style="display:flex;gap:8px">
-              <span style="flex:1;text-align:center;padding:8px;border-radius:8px;border:1px solid var(--line);font-size:13px;color:var(--muted)">Easy</span>
-              <span style="flex:1;text-align:center;padding:8px;border-radius:8px;background:var(--accent);color:#fff;font-size:13px;font-weight:600">Medium</span>
-              <span style="flex:1;text-align:center;padding:8px;border-radius:8px;border:1px solid var(--line);font-size:13px;color:var(--muted)">Hard</span>
-            </div>
-            <div style="margin-top:18px;font-family:var(--f-mono);font-size:11px;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted);margin-bottom:9px">Question types</div>
-            <div style="display:flex;flex-wrap:wrap;gap:8px">
-              <span style="display:flex;align-items:center;gap:7px;padding:7px 12px;border-radius:20px;background:rgba(15,138,79,0.08);font-size:13px;font-weight:500;color:var(--accent)"><span style="width:14px;height:14px;border-radius:4px;background:var(--accent);color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center">✓</span>Multiple choice</span>
-              <span style="display:flex;align-items:center;gap:7px;padding:7px 12px;border-radius:20px;background:rgba(15,138,79,0.08);font-size:13px;font-weight:500;color:var(--accent)"><span style="width:14px;height:14px;border-radius:4px;background:var(--accent);color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center">✓</span>True / False</span>
-              <span style="display:flex;align-items:center;gap:7px;padding:7px 12px;border-radius:20px;border:1px solid var(--line);font-size:13px;color:var(--muted)">Short answer</span>
-            </div>
-            <div style="margin-top:22px;background:var(--ink);color:#fff;text-align:center;padding:12px;border-radius:10px;font-weight:600;font-size:14px">Generate test</div>
-          </div>
-          <!-- output side -->
-          <div style="padding:34px 32px;background:var(--bg)">
-            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:18px">
-              <div style="font-family:var(--f-mono);font-size:11px;letter-spacing:0.04em;text-transform:uppercase;color:var(--faint)">Generated · 8 questions</div>
-              <span style="font-size:12px;font-weight:600;color:var(--accent)">Export PDF ↓</span>
-            </div>
-            <div class="card" style="border-radius:12px;padding:18px 18px 16px;margin-bottom:12px">
-              <div style="display:flex;gap:9px;margin-bottom:11px"><span style="font-family:var(--f-mono);font-size:12px;font-weight:600;color:var(--accent)">Q1</span><span style="font-size:11px;font-family:var(--f-mono);color:var(--faint);align-self:center">Multiple choice</span></div>
-              <p style="font-size:14.5px;font-weight:600;line-height:1.5;margin-bottom:12px">Where do the light-dependent reactions of photosynthesis take place?</p>
-              <div style="display:flex;flex-direction:column;gap:7px;font-size:13.5px;color:var(--muted)">
-                <div style="padding:9px 12px;border:1px solid var(--line);border-radius:8px">A · The stroma</div>
-                <div style="padding:9px 12px;border:1px solid var(--accent);border-radius:8px;background:rgba(15,138,79,0.07);color:var(--ink);font-weight:600;display:flex;justify-content:space-between">B · The thylakoid membrane <span style="color:var(--accent)">✓</span></div>
-                <div style="padding:9px 12px;border:1px solid var(--line);border-radius:8px">C · The mitochondria</div>
-              </div>
-            </div>
-            <div class="card" style="border-radius:12px;padding:18px;opacity:0.62">
-              <div style="display:flex;gap:9px;margin-bottom:11px"><span style="font-family:var(--f-mono);font-size:12px;font-weight:600;color:var(--accent)">Q2</span><span style="font-size:11px;font-family:var(--f-mono);color:var(--faint);align-self:center">True / False</span></div>
-              <p style="font-size:14.5px;font-weight:600;line-height:1.5">The light-dependent reactions produce ATP and NADPH.</p>
-            </div>
-          </div>
-        </div>
+      <div style="margin-top:24px">
+        <a class="pbtn pbtn-primary" href="{{ resumeUrl }}" download>Download résumé →</a>
       </div>
     </section>
 
-    <!-- FEATURES -->
-    <section class="wrap" style="padding-top:72px;padding-bottom:24px">
-      <div style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:40px">
-        <h2 style="font-size:40px">What it does</h2>
-        <p style="font-size:16px;color:var(--muted);max-width:40ch">Every feature exists to make a study session faster — and every answer is grounded in the text you paste.</p>
-      </div>
-      <div class="grid-3">
-        <div class="feature card"><div class="ic">✦</div><h3>Three question types</h3><p>Multiple choice, true/false, and short answer — mix and match whatever fits the material.</p></div>
-        <div class="feature card"><div class="ic">⟐</div><h3>You set the shape</h3><p>Choose how many questions to generate and how hard they should be.</p></div>
-        <div class="feature card"><div class="ic">◎</div><h3>Grounded in your text</h3><p>Every question is answerable from what you pasted. No invented facts, no hallucinations.</p></div>
-        <div class="feature card"><div class="ic">⇪</div><h3>Import a PDF</h3><p>Pull text straight out of a lecture PDF into the material box in one click.</p></div>
-        <div class="feature card"><div class="ic">✓</div><h3>Answer keys</h3><p>Reveal or hide answers with short explanations as you work through the test.</p></div>
-        <div class="feature card"><div class="ic">↓</div><h3>Export to PDF</h3><p>Download a clean blank test, or a full answer key, ready to print and study.</p></div>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section class="wrap" style="padding-top:64px;padding-bottom:64px">
-      <h2 style="font-size:40px;margin-bottom:40px">Three steps</h2>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)">
-        <div style="padding:28px 26px 30px;border-right:1px solid var(--line)"><div class="serif-i" style="font-family:var(--f-display);font-size:34px;color:var(--accent);margin-bottom:14px">01</div><h3 style="font-family:var(--f-body);font-size:17px;font-weight:700;margin-bottom:8px">Paste your material</h3><p style="font-size:14.5px;line-height:1.55;color:var(--muted)">Drop in notes, a chapter, or a study guide — or import it straight from a PDF.</p></div>
-        <div style="padding:28px 26px 30px;border-right:1px solid var(--line)"><div class="serif-i" style="font-family:var(--f-display);font-size:34px;color:var(--accent);margin-bottom:14px">02</div><h3 style="font-family:var(--f-body);font-size:17px;font-weight:700;margin-bottom:8px">Pick the format</h3><p style="font-size:14.5px;line-height:1.55;color:var(--muted)">Set difficulty, question count, and which question types you want.</p></div>
-        <div style="padding:28px 26px 30px"><div class="serif-i" style="font-family:var(--f-display);font-size:34px;color:var(--accent);margin-bottom:14px">03</div><h3 style="font-family:var(--f-body);font-size:17px;font-weight:700;margin-bottom:8px">Study & export</h3><p style="font-size:14.5px;line-height:1.55;color:var(--muted)">Work through the test, check the answer key, then export a printable copy.</p></div>
-      </div>
-    </section>
-
-    <!-- CTA / CONTACT -->
-    <section class="wrap" style="padding-top:24px;padding-bottom:96px">
-      <div class="cta-block">
-        <div class="orb"></div>
-        <h2 style="font-size:46px;line-height:1.08;max-width:16ch;position:relative">Try it yourself, or take a look under the hood.</h2>
-        <div style="display:flex;gap:14px;margin-top:30px;flex-wrap:wrap;position:relative">
-          <a class="btn btn-primary" href="https://test-maker-murex.vercel.app/" target="_blank" rel="noopener">Open the live demo <span>↗</span></a>
-          <a class="btn" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:var(--bg)" href="https://github.com/lucy-nyc/test-maker" target="_blank" rel="noopener">View the code</a>
-        </div>
-        <div style="display:flex;gap:26px;margin-top:46px;padding-top:30px;border-top:1px solid rgba(255,255,255,0.12);flex-wrap:wrap;font-size:14.5px;position:relative">
-          <a href="mailto:lucynyc06@gmail.com" style="color:var(--bg);opacity:0.78">lucynyc06@gmail.com</a>
-          <a href="https://github.com/lucy-nyc" target="_blank" rel="noopener" style="color:var(--bg);opacity:0.78">github.com/lucy-nyc</a>
-          <a href="about.html" style="color:var(--bg);opacity:0.78">More about me →</a>
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <span>© 2026 Lucy Yang</span>
-      <span class="mono">Designed &amp; built by hand</span>
+    <footer style="text-align:center;color:#6b665c;font-size:14px;padding:64px 0 72px;margin-top:32px;border-top:1px solid #e7e2d8">
+      Lucy Yang &nbsp;·&nbsp; Software Engineer &nbsp;·&nbsp; New York, NY
     </footer>
-  </body>
+
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showDemo&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Content&quot;},&quot;showAlsoBuilt&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Content&quot;},&quot;resumeUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;assets/lucy-yang-resume.pdf&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Content&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showDemo: this.props.showDemo ?? true,
+      showAlsoBuilt: this.props.showAlsoBuilt ?? true,
+      resumeUrl: this.props.resumeUrl ?? "assets/lucy-yang-resume.pdf",
+    };
+  }
+}
+</script>
+</body>
 </html>

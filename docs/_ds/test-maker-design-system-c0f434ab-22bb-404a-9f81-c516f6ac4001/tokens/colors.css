@@ -1,0 +1,53 @@
+/* Test Maker — Color tokens
+ * Palette is a warm "study paper" set: cream backgrounds, brown ink,
+ * a terracotta/rust accent, and a muted green reserved for correct answers.
+ * Base values are lifted verbatim from public/index.html (the app) and
+ * docs/index.html (the marketing site). */
+
+:root {
+  /* --- Base neutrals (paper & ink) --- */
+  --paper-cream: #f4f1ea;   /* app page background */
+  --paper-warm: #faf8f4;    /* marketing page background */
+  --paper-card: #fffdf8;    /* app card surface (very warm white) */
+  --paper-field: #fffefb;   /* input/textarea fill */
+  --paper-white: #ffffff;   /* marketing card surface */
+
+  --ink-900: #2c2a26;       /* primary text — warm near-black */
+  --ink-500: #6b665c;       /* muted text — warm brown-grey */
+
+  --line-warm: #e3ddd0;     /* app hairline borders */
+  --line-cool: #e7e2d8;     /* marketing hairline borders */
+
+  /* --- Accent (terracotta / rust) --- */
+  --rust-600: #b5552d;      /* app accent — buttons, numbers, links */
+  --rust-550: #b5563f;      /* marketing accent (a touch redder) */
+  --rust-100: #f0dccf;      /* soft accent tint — type pills */
+
+  /* --- Correct-answer green --- */
+  --green-600: #3f7d52;     /* answer key / success */
+  --green-50: #f1f6f1;      /* answer callout background */
+
+  /* ------------------------------------------------------------------ */
+  /* Semantic aliases — prefer these in components                       */
+  /* ------------------------------------------------------------------ */
+  --surface-page: var(--paper-cream);
+  --surface-page-marketing: var(--paper-warm);
+  --surface-card: var(--paper-card);
+  --surface-card-plain: var(--paper-white);
+  --surface-field: var(--paper-field);
+
+  --text-body: var(--ink-900);
+  --text-muted: var(--ink-500);
+  --text-accent: var(--rust-600);
+  --text-on-accent: #ffffff;
+
+  --border-default: var(--line-warm);
+  --border-marketing: var(--line-cool);
+
+  --accent: var(--rust-600);
+  --accent-marketing: var(--rust-550);
+  --accent-soft: var(--rust-100);
+
+  --success: var(--green-600);
+  --success-soft: var(--green-50);
+}

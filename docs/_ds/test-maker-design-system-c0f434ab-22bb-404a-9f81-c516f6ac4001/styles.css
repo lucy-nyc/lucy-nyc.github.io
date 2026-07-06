@@ -1,0 +1,7 @@
+/* Test Maker — global stylesheet entry point.
+ * Consumers link THIS file. It is a manifest of @imports only — no rules here.
+ * Everything reachable from these imports ships to consumers. */
+
+@import "./tokens/colors.css";
+@import "./tokens/typography.css";
+@import "./tokens/spacing.css";
